@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCreatorIA - Plataforma de Creación de Páginas Web con IA</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- PUNTO DE EXPANSIÓN: Agregar Google Fonts -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"> -->
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🚀</span>
+                <a href="index.html">WebCreatorIA</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#modulos">Módulos</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Crea Sitios Web Profesionales con Inteligencia Artificial</h1>
+            <p class="hero-subtitle">
+                WebCreatorIA combina extracción de código, diseños predeterminados, 
+                búsqueda de imágenes y generación automática para crear tu sitio web perfecto.
+            </p>
+            <div class="hero-buttons">
+                <a href="#demo" class="btn btn-primary">Comenzar Ahora</a>
+                <a href="#modulos" class="btn btn-secondary">Ver Módulos</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-preview">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre class="code-content"><!-- Tu sitio web generado -->
+<div class="hero">
+  <h1>¡Hola Mundo!</h1>
+</div></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulos Section -->
+    <section id="modulos" class="modulos">
+        <div class="container">
+            <h2 class="section-title">Nuestros 6 Módulos</h2>
+            <p class="section-subtitle">Cada módulo está diseñado para trabajar en conjunto y ofrecerte la mejor experiencia</p>
+            
+            <div class="modulos-grid">
+                <!-- Módulo 1 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">🔍</div>
+                    <h3>1. Extractor de Código</h3>
+                    <p>Scraper con Puppeteer que captura HTML/CSS de sitios web para usar como inspiración.</p>
+                    <ul class="modulo-features">
+                        <li>Extracción de HTML/CSS</li>
+                        <li>Captura de screenshots</li>
+                        <li>Análisis de paleta de colores</li>
+                    </ul>
+                </div>
+
+                <!-- Módulo 2 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">📋</div>
+                    <h3>2. Datos Empresa/Persona</h3>
+                    <p>Formulario para almacenar la información de tu negocio o perfil personal.</p>
+                    <ul class="modulo-features">
+                        <li>Información de contacto</li>
+                        <li>Redes sociales</li>
+                        <li>Preferencias de diseño</li>
+                    </ul>
+                </div>
+
+                <!-- Módulo 3 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">🎨</div>
+                    <h3>3. Diseños Predeterminados</h3>
+                    <p>Biblioteca de plantillas HTML/CSS reutilizables para comenzar rápidamente.</p>
+                    <ul class="modulo-features">
+                        <li>Múltiples categorías</li>
+                        <li>Personalización total</li>
+                        <li>Responsive design</li>
+                    </ul>
+                </div>
+
+                <!-- Módulo 4 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">🖼️</div>
+                    <h3>4. Buscador de Imágenes</h3>
+                    <p>Integración con Unsplash y Pexels para encontrar las imágenes perfectas.</p>
+                    <ul class="modulo-features">
+                        <li>Búsqueda por término</li>
+                        <li>Filtrado por orientación</li>
+                        <li>Imágenes libres de derechos</li>
+                    </ul>
+                </div>
+
+                <!-- Módulo 5 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">📦</div>
+                    <h3>5. Generador Automático</h3>
+                    <p>Compilador que genera un ZIP con tu proyecto web completo.</p>
+                    <ul class="modulo-features">
+                        <li>HTML, CSS, JS incluidos</li>
+                        <li>Estructura de carpetas</li>
+                        <li>Listo para desplegar</li>
+                    </ul>
+                </div>
+
+                <!-- Módulo 6 -->
+                <div class="modulo-card destacado">
+                    <div class="modulo-icon">🤖</div>
+                    <h3>6. IA Creativa</h3>
+                    <p>Integración con OpenAI para generar textos y estructura de páginas.</p>
+                    <ul class="modulo-features">
+                        <li>Contenido automático</li>
+                        <li>Sugerencias de diseño</li>
+                        <li>SEO optimizado</li>
+                    </ul>
+                    <span class="badge">IA Power</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2 class="section-title">Prueba WebCreatorIA</h2>
+            <p class="section-subtitle">Completa el formulario y genera tu sitio web en minutos</p>
+
+            <div class="demo-container">
+                <form id="formulario-demo" class="formulario-demo">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre de tu Empresa/Proyecto</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Ej: Mi Empresa SAS">
+                        </div>
+                        <div class="form-group">
+                            <label for="industria">Industria/Sector</label>
+                            <select id="industria" name="industria" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="tecnologia">Tecnología</option>
+                                <option value="salud">Salud</option>
+                                <option value="educacion">Educación</option>
+                                <option value="restaurante">Restaurante</option>
+                                <option value="tienda">Tienda/Comercio</option>
+                                <option value="servicios">Servicios</option>
+                                <option value="arte">Arte y Cultura</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email de Contacto</label>
+                            <input type="email" id="email" name="email" required placeholder="contacto@miempresa.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="tipoSitio">Tipo de Sitio</label>
+                            <select id="tipoSitio" name="tipoSitio" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="landing">Landing Page</option>
+                                <option value="corporativo">Sitio Corporativo</option>
+                                <option value="portafolio">Portafolio</option>
+                                <option value="tienda">Tienda Online</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">Descripción de tu Negocio</label>
+                        <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describe brevemente qué hace tu empresa, tus servicios, tu misión..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estilo">Estilo Preferido</label>
+                        <div class="estilo-opciones">
+                            <label class="estilo-opcion">
+                                <input type="radio" name="estilo" value="moderno" checked>
+                                <span>Moderno</span>
+                            </label>
+                            <label class="estilo-opcion">
+                                <input type="radio" name="estilo" value="minimalista">
+                                <span>Minimalista</span>
+                            </label>
+                            <label class="estilo-opcion">
+                                <input type="radio" name="estilo" value="corporativo">
+                                <span>Corporativo</span>
+                            </label>
+                            <label class="estilo-opcion">
+                                <input type="radio" name="estilo" value="creativo">
+                                <span>Creativo</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <span class="btn-icon">✨</span>
+                        Generar Sitio con IA
+                    </button>
+                </form>
+
+                <div id="resultado-demo" class="resultado-demo" style="display: none;">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Generando tu sitio web...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características Section -->
+    <section class="caracteristicas">
+        <div class="container">
+            <div class="caracteristicas-grid">
+                <div class="caracteristica">
+                    <div class="caracteristica-icon">⚡</div>
+                    <h3>Rápido</h3>
+                    <p>Genera tu sitio web en minutos, no en días.</p>
+                </div>
+                <div class="caracteristica">
+                    <div class="caracteristica-icon">🎯</div>
+                    <h3>Personalizado</h3>
+                    <p>Adaptado a tu industria y preferencias.</p>
+                </div>
+                <div class="caracteristica">
+                    <div class="caracteristica-icon">📱</div>
+                    <h3>Responsive</h3>
+                    <p>Se ve perfecto en todos los dispositivos.</p>
+                </div>
+                <div class="caracteristica">
+                    <div class="caracteristica-icon">🔧</div>
+                    <h3>Editable</h3>
+                    <p>Código limpio y fácil de modificar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">¿Tienes Preguntas?</h2>
+            <p class="section-subtitle">Estamos aquí para ayudarte a crear el sitio web de tus sueños</p>
+            
+            <div class="contacto-info">
+                <div class="contacto-item">
+                    <span class="contacto-icon">📧</span>
+                    <h4>Email</h4>
+                    <a href="mailto:info@webcreatoria.com">info@webcreatoria.com</a>
+                </div>
+                <div class="contacto-item">
+                    <span class="contacto-icon">💬</span>
+                    <h4>Soporte</h4>
+                    <p>Disponible 24/7</p>
+                </div>
+                <div class="contacto-item">
+                    <span class="contacto-icon">📚</span>
+                    <h4>Documentación</h4>
+                    <a href="docs/README.md">Ver documentación</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>WebCreatorIA</h3>
+                    <p>Plataforma de creación de páginas web con Inteligencia Artificial.</p>
+                </div>
+                <div class="footer-enlaces">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#modulos">Módulos</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="docs/README.md">Documentación</a></li>
+                    </ul>
+                </div>
+                <div class="footer-enlaces">
+                    <h4>Módulos</h4>
+                    <ul>
+                        <li><a href="#">Extractor de Código</a></li>
+                        <li><a href="#">Diseños Predeterminados</a></li>
+                        <li><a href="#">Buscador de Imágenes</a></li>
+                        <li><a href="#">IA Creativa</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebCreatorIA. Todos los derechos reservados.</p>
+                <p>Desarrollado con ❤️ y Inteligencia Artificial</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

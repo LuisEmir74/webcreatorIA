@@ -1,0 +1,1026 @@
+/**
+ * WebCreatorIA - Módulo 1: Extractor de Código
+ * Hoja de Estilos CSS
+ * 
+ * Sistema de diseño basado en tema oscuro profesional con la siguiente paleta:
+ * - Fondo principal: #1E1E2F (azul grisáceo oscuro)
+ * - Color primario: #4CAF50 (verde)
+ * - Color secundario: #FFC107 (amarillo)
+ * - Texto primario: #FFFFFF (blanco)
+ * - Texto secundario: #B0BEC5 (gris claro)
+ * 
+ * Tipografía:
+ * - Títulos: Poppins (600-700 weight)
+ * - Cuerpo: Roboto (400-500 weight)
+ * 
+ * @author WebCreatorIA Team
+ * @version 1.0.0
+ */
+
+/* =====================================================
+   IMPORTACIÓN DE FUENTES DE GOOGLE
+   ===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+/* =====================================================
+   VARIABLES CSS - SISTEMA DE DISEÑO
+   ===================================================== */
+:root {
+  /* Paleta de colores principal */
+  --color-fondo: #1E1E2F;
+  --color-fondo-secundario: #2C2C3E;
+  --color-fondo-terciario: #363654;
+  
+  /* Colores de marca */
+  --color-primario: #4CAF50;
+  --color-primario-hover: #45a049;
+  --color-primario-activo: #3d8b40;
+  
+  --color-secundario: #FFC107;
+  --color-secundario-hover: #ffb300;
+  --color-secundario-activo: #ffa000;
+  
+  /* Colores de texto */
+  --color-texto-primario: #FFFFFF;
+  --color-texto-secundario: #B0BEC5;
+  --color-texto-terciario: #78909C;
+  
+  /* Colores de estado */
+  --color-exito: #4CAF50;
+  --color-error: #ef5350;
+  --color-info: #42a5f5;
+  --color-advertencia: #FFC107;
+  
+  /* Bordes */
+  --color-borde: #B0BEC5;
+  --color-borde-suave: rgba(176, 190, 197, 0.2);
+  
+  /* Tipografía */
+  --fuente-titulos: 'Poppins', sans-serif;
+  --fuente-cuerpo: 'Roboto', sans-serif;
+  
+  /* Espaciado */
+  --espacio-xs: 4px;
+  --espacio-sm: 8px;
+  --espacio-md: 16px;
+  --espacio-lg: 24px;
+  --espacio-xl: 32px;
+  --espacio-2xl: 48px;
+  --espacio-3xl: 64px;
+  
+  /* Border radius */
+  --radio-sm: 4px;
+  --radio-md: 8px;
+  --radio-lg: 12px;
+  --radio-xl: 16px;
+  --radio-full: 9999px;
+  
+  /* Sombras */
+  --sombra-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --sombra-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --sombra-lg: 0 8px 24px rgba(0, 0, 0, 0.2);
+  --sombra-xl: 0 12px 48px rgba(0, 0, 0, 0.25);
+  
+  /* Transiciones */
+  --transicion-rapida: 0.15s ease;
+  --transicion-normal: 0.3s ease;
+  --transicion-lenta: 0.5s ease;
+}
+
+/* =====================================================
+   RESET Y ESTILOS BASE
+   ===================================================== */
+
+/* Reset universal para consistencia entre navegadores */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Configuración base del documento */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--fuente-cuerpo);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-texto-primario);
+  background-color: var(--color-fondo);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+
+/* Títulos principales - Poppins */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-texto-primario);
+  margin-bottom: var(--espacio-md);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+/* Párrafos y texto corporal - Roboto */
+p {
+  font-family: var(--fuente-cuerpo);
+  font-weight: 400;
+  color: var(--color-texto-secundario);
+  margin-bottom: var(--espacio-md);
+  line-height: 1.7;
+}
+
+/* Enlaces */
+a {
+  color: var(--color-primario);
+  text-decoration: none;
+  transition: color var(--transicion-rapida);
+}
+
+a:hover {
+  color: var(--color-primario-hover);
+}
+
+/* =====================================================
+   BARRA DE NAVEGACIÓN
+   ===================================================== */
+
+/**
+ * Barra de navegación principal
+ * Diseño full-width en la parte superior con jerarquía visual clara
+ */
+.navbar {
+  background-color: var(--color-fondo);
+  padding: var(--espacio-md) var(--espacio-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-borde-suave);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+/**
+ * Contenedor del logo y nombre de la marca
+ */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+}
+
+.navbar-brand .logo-icon {
+  font-size: 1.75rem;
+}
+
+.navbar-brand a {
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-texto-primario);
+  text-decoration: none;
+}
+
+/**
+ * Menú de navegación principal
+ */
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-lg);
+  list-style: none;
+}
+
+/**
+ * Enlaces de navegación
+ * Activos: #4CAF50 | Inactivos: #B0BEC5
+ */
+.navbar-link {
+  font-family: var(--fuente-titulos);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--color-texto-secundario);
+  text-decoration: none;
+  padding: var(--espacio-sm) var(--espacio-md);
+  border-radius: var(--radio-md);
+  transition: all var(--transicion-normal);
+  position: relative;
+}
+
+.navbar-link:hover {
+  color: var(--color-texto-primario);
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+/**
+ * Estado activo de enlaces de navegación
+ */
+.navbar-link.active {
+  color: var(--color-primario);
+  background-color: rgba(76, 175, 80, 0.15);
+}
+
+.navbar-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  background-color: var(--color-primario);
+  border-radius: var(--radio-full);
+}
+
+/**
+ * Botón de menú móvil (hamburguesa)
+ */
+.navbar-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--espacio-sm);
+}
+
+.navbar-toggle span {
+  width: 24px;
+  height: 2px;
+  background-color: var(--color-texto-primario);
+  transition: all var(--transicion-normal);
+}
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+   ===================================================== */
+
+/**
+ * Contenedor principal centrado
+ * Ancho máximo con márgenes automáticos
+ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--espacio-xl);
+}
+
+/* =====================================================
+   ENCABEZADO DEL MÓDULO
+   ===================================================== */
+
+/**
+ * Sección de encabezado del módulo extractor
+ * Incluye título principal y descripción
+ */
+.module-header {
+  text-align: center;
+  padding: var(--espacio-3xl) var(--espacio-xl);
+  margin-bottom: var(--espacio-xl);
+}
+
+.module-header .module-icon {
+  font-size: 4rem;
+  margin-bottom: var(--espacio-md);
+  display: block;
+}
+
+.module-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--espacio-md);
+  background: linear-gradient(135deg, var(--color-texto-primario) 0%, var(--color-texto-secundario) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.module-header p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--color-texto-secundario);
+}
+
+/* =====================================================
+   TARJETAS Y SECCIONES
+   ===================================================== */
+
+/**
+ * Tarjeta base para secciones
+ * Fondo secundario con sombra suave
+ */
+.card {
+  background-color: var(--color-fondo-secundario);
+  border-radius: var(--radio-lg);
+  padding: var(--espacio-xl);
+  margin-bottom: var(--espacio-lg);
+  box-shadow: var(--sombra-md);
+  border: 1px solid var(--color-borde-suave);
+  transition: transform var(--transicion-normal), box-shadow var(--transicion-normal);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-lg);
+}
+
+/**
+ * Encabezado de tarjeta
+ */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-md);
+  margin-bottom: var(--espacio-lg);
+  padding-bottom: var(--espacio-md);
+  border-bottom: 1px solid var(--color-borde-suave);
+}
+
+.card-header .icon {
+  font-size: 1.5rem;
+}
+
+.card-header h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+/* =====================================================
+   FORMULARIOS
+   ===================================================== */
+
+/**
+ * Grupo de formulario
+ */
+.form-group {
+  margin-bottom: var(--espacio-lg);
+}
+
+/**
+ * Etiquetas de formulario
+ */
+.form-label {
+  display: block;
+  font-family: var(--fuente-titulos);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--color-texto-primario);
+  margin-bottom: var(--espacio-sm);
+}
+
+/**
+ * Campos de entrada
+ * Fondo: #2C2C3E | Borde: #B0BEC5 | Texto: #FFFFFF
+ */
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: var(--espacio-md);
+  font-family: var(--fuente-cuerpo);
+  font-size: 1rem;
+  color: var(--color-texto-primario);
+  background-color: var(--color-fondo-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  transition: all var(--transicion-rapida);
+  outline: none;
+}
+
+.form-input::placeholder {
+  color: var(--color-texto-terciario);
+}
+
+/**
+ * Estados de foco en inputs
+ */
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+}
+
+/**
+ * Textarea con resize vertical
+ */
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/**
+ * Select personalizado
+ */
+.form-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23B0BEC5' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--espacio-md) center;
+  padding-right: var(--espacio-2xl);
+}
+
+/* =====================================================
+   BOTONES
+   ===================================================== */
+
+/**
+ * Estilos base de botones
+ * Border radius: 8px | Transición: 0.3s
+ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espacio-sm);
+  padding: var(--espacio-md) var(--espacio-lg);
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: var(--radio-md);
+  cursor: pointer;
+  transition: all var(--transicion-normal);
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/**
+ * Botón primario
+ * Fondo: #4CAF50 | Texto: blanco
+ */
+.btn-primary {
+  background-color: var(--color-primario);
+  color: var(--color-texto-primario);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primario-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-md);
+}
+
+.btn-primary:active:not(:disabled) {
+  background-color: var(--color-primario-activo);
+  transform: translateY(0);
+}
+
+/**
+ * Botón secundario
+ * Fondo: #FFC107 | Texto: negro
+ */
+.btn-secondary {
+  background-color: var(--color-secundario);
+  color: #1a1a2e;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--color-secundario-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-md);
+}
+
+.btn-secondary:active:not(:disabled) {
+  background-color: var(--color-secundario-activo);
+  transform: translateY(0);
+}
+
+/**
+ * Botón de contorno (outline)
+ */
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-texto-primario);
+  border: 2px solid var(--color-borde);
+}
+
+.btn-outline:hover:not(:disabled) {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+  background-color: rgba(76, 175, 80, 0.1);
+}
+
+/**
+ * Botón de descarga
+ */
+.btn-download {
+  background-color: var(--color-primario);
+  color: var(--color-texto-primario);
+  flex: 1;
+  min-width: 180px;
+}
+
+.btn-download:hover:not(:disabled) {
+  background-color: var(--color-primario-hover);
+}
+
+/**
+ * Botón de acción
+ */
+.btn-action {
+  background-color: var(--color-secundario);
+  color: #1a1a2e;
+}
+
+.btn-action:hover:not(:disabled) {
+  background-color: var(--color-secundario-hover);
+}
+
+/**
+ * Grupo de botones
+ */
+.btn-group {
+  display: flex;
+  gap: var(--espacio-md);
+  flex-wrap: wrap;
+}
+
+/* =====================================================
+   MENSAJES DE ESTADO
+   ===================================================== */
+
+/**
+ * Contenedor de mensajes
+ */
+.alert {
+  padding: var(--espacio-md) var(--espacio-lg);
+  border-radius: var(--radio-md);
+  margin-bottom: var(--espacio-lg);
+  display: none;
+  align-items: center;
+  gap: var(--espacio-md);
+  font-size: 0.9rem;
+  animation: slideIn 0.3s ease;
+}
+
+.alert.show {
+  display: flex;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/**
+ * Mensaje de éxito
+ */
+.alert-success {
+  background-color: rgba(76, 175, 80, 0.15);
+  border: 1px solid var(--color-exito);
+  color: var(--color-exito);
+}
+
+/**
+ * Mensaje de error
+ */
+.alert-error {
+  background-color: rgba(239, 83, 80, 0.15);
+  border: 1px solid var(--color-error);
+  color: var(--color-error);
+}
+
+/**
+ * Mensaje de información
+ */
+.alert-info {
+  background-color: rgba(66, 165, 245, 0.15);
+  border: 1px solid var(--color-info);
+  color: var(--color-info);
+}
+
+.alert-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+/* =====================================================
+   EDITOR DE CÓDIGO
+   ===================================================== */
+
+/**
+ * Contenedor del editor
+ * Tema oscuro profesional
+ */
+.code-editor {
+  background-color: #1a1a2e;
+  border-radius: var(--radio-lg);
+  overflow: hidden;
+  box-shadow: var(--sombra-lg);
+  border: 1px solid var(--color-borde-suave);
+}
+
+/**
+ * Barra de título del editor
+ */
+.code-editor-header {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+  padding: var(--espacio-md) var(--espacio-lg);
+  background-color: var(--color-fondo-terciario);
+  border-bottom: 1px solid var(--color-borde-suave);
+}
+
+.code-editor-header .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.code-editor-header .dot-red {
+  background-color: #ff5f56;
+}
+
+.code-editor-header .dot-yellow {
+  background-color: #ffbd2e;
+}
+
+.code-editor-header .dot-green {
+  background-color: #27c93f;
+}
+
+.code-editor-header .filename {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  color: var(--color-texto-terciario);
+  margin-left: var(--espacio-md);
+}
+
+/**
+ * Área de contenido del editor
+ */
+.code-editor-content {
+  padding: var(--espacio-lg);
+  max-height: 400px;
+  overflow: auto;
+}
+
+.code-editor-content pre {
+  margin: 0;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Scrollbar personalizado para el editor */
+.code-editor-content::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.code-editor-content::-webkit-scrollbar-track {
+  background: var(--color-fondo);
+}
+
+.code-editor-content::-webkit-scrollbar-thumb {
+  background: var(--color-borde);
+  border-radius: var(--radio-full);
+}
+
+.code-editor-content::-webkit-scrollbar-thumb:hover {
+  background: var(--color-texto-terciario);
+}
+
+/* =====================================================
+   ÁREA DE CARGA (LOADING)
+   ===================================================== */
+
+/**
+ * Contenedor de estado de carga
+ */
+.loading {
+  display: none;
+  text-align: center;
+  padding: var(--espacio-xl);
+}
+
+.loading.show {
+  display: block;
+}
+
+/**
+ * Spinner animado
+ */
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--color-borde-suave);
+  border-top-color: var(--color-primario);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto var(--espacio-md);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  font-family: var(--fuente-titulos);
+  font-weight: 500;
+  color: var(--color-texto-secundario);
+}
+
+/* =====================================================
+   SELECTOR DE ARCHIVOS
+   ===================================================== */
+
+/**
+ * Sección del selector de diseños
+ */
+.selector-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+}
+
+.selector-row {
+  display: flex;
+  gap: var(--espacio-md);
+  align-items: flex-end;
+}
+
+.selector-row .form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.selector-info {
+  font-size: 0.85rem;
+  color: var(--color-texto-terciario);
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-xs);
+}
+
+/* =====================================================
+   PIE DE PÁGINA
+   ===================================================== */
+
+/**
+ * Pie de página del módulo
+ */
+.module-footer {
+  text-align: center;
+  padding: var(--espacio-xl);
+  margin-top: var(--espacio-xl);
+  border-top: 1px solid var(--color-borde-suave);
+}
+
+.module-footer p {
+  font-size: 0.9rem;
+  color: var(--color-texto-terciario);
+  margin-bottom: var(--espacio-sm);
+}
+
+.module-footer a {
+  color: var(--color-primario);
+  font-weight: 500;
+}
+
+/* =====================================================
+   DISEÑO RESPONSIVE
+   ===================================================== */
+
+/**
+ * Tablet (768px - 1024px)
+ */
+@media (max-width: 1024px) {
+  .container {
+    padding: var(--espacio-lg);
+  }
+  
+  .module-header h1 {
+    font-size: 2rem;
+  }
+  
+  .btn-group {
+    flex-direction: column;
+  }
+  
+  .btn-download {
+    width: 100%;
+  }
+}
+
+/**
+ * Mobile (hasta 768px)
+ */
+@media (max-width: 768px) {
+  :root {
+    --espacio-xl: 24px;
+    --espacio-2xl: 32px;
+    --espacio-3xl: 48px;
+  }
+  
+  /* Navegación móvil */
+  .navbar-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--color-fondo);
+    flex-direction: column;
+    padding: var(--espacio-md);
+    border-bottom: 1px solid var(--color-borde-suave);
+    box-shadow: var(--sombra-md);
+  }
+  
+  .navbar-menu.active {
+    display: flex;
+  }
+  
+  .navbar-toggle {
+    display: flex;
+  }
+  
+  /* Encabezado */
+  .module-header {
+    padding: var(--espacio-xl) var(--espacio-md);
+  }
+  
+  .module-header h1 {
+    font-size: 1.75rem;
+  }
+  
+  .module-header p {
+    font-size: 1rem;
+  }
+  
+  /* Tarjetas */
+  .card {
+    padding: var(--espacio-lg);
+  }
+  
+  /* Selector */
+  .selector-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  /* Botones */
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  /* Editor */
+  .code-editor-content {
+    max-height: 300px;
+  }
+}
+
+/**
+ * Mobile pequeño (hasta 480px)
+ */
+@media (max-width: 480px) {
+  .container {
+    padding: var(--espacio-md);
+  }
+  
+  .module-header .module-icon {
+    font-size: 3rem;
+  }
+  
+  .module-header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =====================================================
+   ACCESIBILIDAD
+   ===================================================== */
+
+/**
+ * Enfoque visible para navegación por teclado
+ */
+*:focus-visible {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 2px;
+}
+
+/**
+ * Reducir movimiento para usuarios sensibles
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/**
+ * Texto de salto para lectores de pantalla
+ */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primario);
+  color: var(--color-texto-primario);
+  padding: var(--espacio-sm) var(--espacio-md);
+  z-index: 9999;
+  transition: top var(--transicion-rapida);
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* =====================================================
+   UTILIDADES
+   ===================================================== */
+
+/**
+ * Centrado de texto
+ */
+.text-center {
+  text-align: center;
+}
+
+/**
+ * Margen superior
+ */
+.mt-lg {
+  margin-top: var(--espacio-lg);
+}
+
+/**
+ * Margen inferior
+ */
+.mb-lg {
+  margin-bottom: var(--espacio-lg);
+}
+
+/**
+ * Ocultar elemento visualmente pero mantener para lectores de pantalla
+ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

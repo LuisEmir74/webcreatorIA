@@ -1,0 +1,54 @@
+{
+  "name": "webcreatoria",
+  "version": "1.0.0",
+  "description": "Plataforma de Creación de Páginas Web con Inteligencia Artificial",
+  "main": "backend/index.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install",
+    "dev": "npm run dev:backend",
+    "dev:backend": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "test": "node tests/ejecutar_tests.js",
+    "test:backend": "cd backend && npm test",
+    "test:modulo1": "node tests/test_extractor.js",
+    "test:modulo2": "node tests/test_datos_empresa.js",
+    "test:modulo3": "node tests/test_disenos.js",
+    "test:modulo4": "node tests/test_imagenes.js",
+    "test:modulo5": "node tests/test_generador.js",
+    "test:modulo6": "node tests/test_ia_creativa.js",
+    "lint": "cd backend && npm run lint",
+    "build": "echo 'Proyecto frontend es HTML/CSS/JS puro, no requiere build'",
+    "clean": "rm -rf backend/node_modules frontend/node_modules node_modules && rm -f package-lock.json backend/package-lock.json frontend/package-lock.json"
+  },
+  "keywords": [
+    "creador-sitios-web",
+    "inteligencia-artificial",
+    "generador-paginas-web",
+    "puppeteer",
+    "express",
+    "mongodb",
+    "unsplash",
+    "pexels"
+  ],
+  "author": "WebCreatorIA Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webcreatoria/webcreatoria.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webcreatoria/webcreatoria/issues"
+  },
+  "homepage": "https://github.com/webcreatoria/webcreatoria#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "config": {
+    "puertoFrontend": 3000,
+    "puertoBackend": 5000
+  },
+  "dependencies": {
+    "mongoose": "^9.6.2"
+  }
+}

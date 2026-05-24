@@ -1,0 +1,197 @@
+# ===================================================================
+# WEBCREATORIA - .gitignore
+# ===================================================================
+# Este archivo define qué archivos y carpetas deben ser ignorados por Git.
+# No se deben commitear archivos sensibles, generados o temporales.
+# ===================================================================
+
+# ===================================================================
+# DEPENDENCIAS
+# ===================================================================
+# Node modules en todas las carpetas
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Archivos de bloqueo de dependencias (opcional - descomentar si se usan)
+# package-lock.json
+# backend/package-lock.json
+# frontend/package-lock.json
+
+# ===================================================================
+# VARIABLES DE ENTORNO
+# ===================================================================
+# Archivos .env con credenciales reales (NUNCA commitear)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Solo permitir el archivo de ejemplo
+!.env.example
+
+# ===================================================================
+# ARCHIVOS GENERADOS Y DE BUILD
+# ===================================================================
+# Backend
+backend/temp/
+backend/uploads/
+backend/output/
+backend/dist/
+backend/build/
+
+# Plantillas generadas por el extractor
+plantillas/
+
+# Frontend (si se usa build)
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/out/
+
+# Archivos compilados
+*.min.js
+*.min.css
+
+# ===================================================================
+# ARCHIVOS DE PRUEBAS TEMPORALES
+# ===================================================================
+# Logs de pruebas
+*.test.log
+*.spec.log
+tests/temp/
+tests/coverage/
+coverage/
+
+# Snapshots de pruebas
+*.snap
+
+# ===================================================================
+# IDEs Y EDITORES
+# ===================================================================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Vim
+*.un~
+.netrwhist
+
+# ===================================================================
+# SISTEMA OPERATIVO
+# ===================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===================================================================
+# CACHE
+# ===================================================================
+# Caché de npm
+.npm
+.npmrc
+
+# Caché de node
+.node_repl_history
+node_modules/.cache/
+
+# Caché de ESLint
+.eslintcache
+
+# Caché de Prettier
+.prettier-cache
+
+# Caché general
+.cache/
+*.cache
+
+# ===================================================================
+# LOGS
+# ===================================================================
+# Logs de la aplicación
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ===================================================================
+# ARCHIVOS DE SEGURIDAD
+# ===================================================================
+# Certificados y claves privadas
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+
+# ===================================================================
+# ARCHIVOS DE CONFIGURACIÓN LOCAL
+# ===================================================================
+# Configuraciones locales específicas
+*.local.js
+*.local.json
+config.local.js
+
+# ===================================================================
+# OTROS ARCHIVOS
+# ===================================================================
+# Archivos de sesión
+*.pid
+*.seed
+*.pid.lock
+
+# Directorios de herramientas
+bower_components/
+jspm_packages/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Error log de node
+npm-debug.log
+
+# ===================================================================
+# FIN DEL .gitignore
+# ===================================================================
